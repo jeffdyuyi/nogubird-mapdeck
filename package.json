@@ -1,0 +1,19 @@
+{
+  "name": "dnd-mapdeck",
+  "version": "2.5.0",
+  "description": "不咕鸟地图管理 (MapDeck) - 本地优先的 TTRPG 战术地图管理工具",
+  "author": "不咕鸟（哈基米德）",
+  "license": "GPL-3.0",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "vue": "^3.5.13"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.2.1",
+    "vite": "^6.2.0"
+  }
+}

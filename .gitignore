@@ -1,0 +1,25 @@
+# Node / Vite
+node_modules/
+frontend_dist/
+dist/
+build/
+*.log
+
+# Python / PyInstaller
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.venv/
+venv/
+
+# Packaged binaries & local user data
+*.exe
+data/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,349 @@
+/* ==========================================================================
+   MapDeck 复古羊皮纸 + 暖棕木框像素风 (Pixel Parchment & Warm Wood UI)
+   ========================================================================== */
+
+/* 全局像素渲染与无圆角硬边规范 */
+.app-container {
+  font-family: 'FusionPixel', "Microsoft YaHei", "PingFang SC", monospace !important;
+  -webkit-font-smoothing: none;
+  font-smooth: never;
+}
+
+/* 暗夜炭黑模式也同步像素硬边边框与字体 */
+.app-container.dark-gold button,
+.app-container.dark-gold input,
+.app-container.dark-gold .map-card,
+.app-container.dark-gold .modal-card,
+.app-container.dark-gold .quick-view-item,
+.app-container.dark-gold .source-item,
+.app-container.dark-gold .pill-btn {
+  border-radius: 0 !important;
+}
+
+/* ==================== 羊皮纸像素风主体 (Parchment Light) ==================== */
+.app-container.parchment-light {
+  background-color: #efe3c8 !important;
+  background-image:
+    radial-gradient(#decba4 1px, transparent 1px),
+    radial-gradient(#e7d7b6 1px, transparent 1px) !important;
+  background-size: 16px 16px !important;
+  background-position: 0 0, 8px 8px !important;
+  color: #2c1b10 !important;
+}
+
+/* 顶栏：暖棕木框横梁 */
+.app-container.parchment-light .title-bar {
+  background-color: #e3d0a8 !important;
+  background-image: linear-gradient(180deg, #eadab7 0%, #dec89c 100%) !important;
+  border-bottom: 3px solid #3b2314 !important;
+  box-shadow: inset 0 2px 0 #f7edd4, inset 0 -2px 0 #b89866 !important;
+}
+
+.app-container.parchment-light .brand-icon {
+  color: #8c4a1c !important;
+  filter: drop-shadow(1px 1px 0 #fff6df);
+}
+
+.app-container.parchment-light .brand-name {
+  color: #2c1b10 !important;
+  text-shadow: 1px 1px 0 #f8efd8;
+  letter-spacing: 0.5px;
+}
+
+.app-container.parchment-light .brand-sub {
+  color: #6b4c35 !important;
+}
+
+.app-container.parchment-light .badge-version {
+  background: #c88a2b !important;
+  color: #fff8e7 !important;
+  border: 2px solid #3b2314 !important;
+  box-shadow: inset 1px 1px 0 #ebc067 !important;
+}
+
+/* 搜索框：凹陷羊皮纸输入槽 */
+.app-container.parchment-light .search-box {
+  background-color: #fbf5e6 !important;
+  border: 2px solid #3b2314 !important;
+  box-shadow: inset 2px 2px 0 #d8c6a0, 2px 2px 0 rgba(59, 35, 20, 0.18) !important;
+}
+
+.app-container.parchment-light .search-box:focus-within {
+  border-color: #9e6218 !important;
+  box-shadow: inset 2px 2px 0 #d8c6a0, 0 0 0 2px #e0a943 !important;
+}
+
+.app-container.parchment-light .search-box input {
+  color: #2c1b10 !important;
+}
+
+.app-container.parchment-light .search-box input::placeholder {
+  color: #8b6f52 !important;
+}
+
+.app-container.parchment-light .kbd-hint {
+  background: #e5d4b0 !important;
+  color: #4a311e !important;
+  border: 2px solid #5c3d2e !important;
+  box-shadow: inset 1px 1px 0 #f7edd4 !important;
+}
+
+/* 像素 3D 凸起按钮体系 */
+.app-container.parchment-light .btn-primary-action {
+  background: #c88a2b !important;
+  border: 2px solid #3b2314 !important;
+  color: #fff8e7 !important;
+  text-shadow: 1px 1px 0 #5c380a;
+  box-shadow: inset 2px 2px 0 #ebc067, inset -2px -2px 0 #946014, 2px 2px 0 #3b2314 !important;
+}
+
+.app-container.parchment-light .btn-primary-action:hover {
+  background: #d69835 !important;
+}
+
+.app-container.parchment-light .btn-primary-action:active,
+.app-container.parchment-light .btn-stash-toggle:active,
+.app-container.parchment-light .btn-settings-toggle:active,
+.app-container.parchment-light .pill-btn:active,
+.app-container.parchment-light .btn-op:active,
+.app-container.parchment-light .btn-batch:active {
+  transform: translate(1px, 1px);
+  box-shadow: inset 2px 2px 0 rgba(59, 35, 20, 0.3) !important;
+}
+
+.app-container.parchment-light .btn-stash-toggle,
+.app-container.parchment-light .btn-settings-toggle {
+  background: #ebdcb9 !important;
+  border: 2px solid #3b2314 !important;
+  color: #2c1b10 !important;
+  box-shadow: inset 2px 2px 0 #faf2dd, inset -2px -2px 0 #bfa577, 2px 2px 0 rgba(59, 35, 20, 0.35) !important;
+}
+
+.app-container.parchment-light .btn-stash-toggle:hover,
+.app-container.parchment-light .btn-settings-toggle:hover {
+  background: #f3e6c8 !important;
+  border-color: #8c5218 !important;
+}
+
+.app-container.parchment-light .btn-stash-toggle.active {
+  background: #e2c58a !important;
+  border-color: #3b2314 !important;
+  color: #4a2a0b !important;
+}
+
+.app-container.parchment-light .stash-count-badge {
+  background: #5c3d2e !important;
+  color: #fff8e7 !important;
+  border: 1px solid #3b2314 !important;
+}
+
+/* 左侧边栏：木框目录面板 */
+.app-container.parchment-light .sidebar {
+  background-color: #e6d6b3 !important;
+  border-right: 3px solid #3b2314 !important;
+  box-shadow: inset -2px 0 0 #bfa577, inset 2px 0 0 #f7edd4 !important;
+}
+
+.app-container.parchment-light .sidebar .section-title {
+  color: #4a311e !important;
+  border-bottom: 2px dashed #b99e70;
+  padding-bottom: 4px;
+}
+
+.app-container.parchment-light .quick-view-item,
+.app-container.parchment-light .source-item {
+  background: #f5ebd4 !important;
+  border: 2px solid #5c3d2e !important;
+  color: #2c1b10 !important;
+  box-shadow: inset 1px 1px 0 #fff9ec, inset -1px -1px 0 #cbb285 !important;
+}
+
+.app-container.parchment-light .quick-view-item:hover,
+.app-container.parchment-light .source-item:hover {
+  background: #fbf4e4 !important;
+  border-color: #3b2314 !important;
+}
+
+.app-container.parchment-light .quick-view-item.active,
+.app-container.parchment-light .source-item.active {
+  background: #d9b673 !important;
+  border: 2px solid #3b2314 !important;
+  color: #2c1b10 !important;
+  box-shadow: inset 2px 2px 0 #f2d89f, inset -2px -2px 0 #a9813f !important;
+}
+
+.app-container.parchment-light .count-badge {
+  background: #cbb285 !important;
+  color: #2c1b10 !important;
+  border: 1px solid #5c3d2e !important;
+}
+
+.app-container.parchment-light .count-badge.gold {
+  background: #e6b84c !important;
+  color: #3b2314 !important;
+  border: 1px solid #3b2314 !important;
+}
+
+.app-container.parchment-light .count-badge.accent {
+  background: #6c9a57 !important;
+  color: #fff8e7 !important;
+  border: 1px solid #2b4720 !important;
+}
+
+/* 药丸按钮 & 筛选胶囊 */
+.app-container.parchment-light .pill-btn {
+  background: #f3e8ce !important;
+  border: 2px solid #5c3d2e !important;
+  color: #3b2314 !important;
+  box-shadow: inset 1px 1px 0 #fff9ec, inset -1px -1px 0 #cbb285 !important;
+}
+
+.app-container.parchment-light .pill-btn:hover {
+  background: #fbf4e4 !important;
+}
+
+.app-container.parchment-light .pill-btn.active {
+  background: #c88a2b !important;
+  color: #fff8e7 !important;
+  border-color: #3b2314 !important;
+  box-shadow: inset 1px 1px 0 #ebc067, inset -1px -1px 0 #8f5c10 !important;
+}
+
+.app-container.parchment-light .tag-capsule {
+  background: #fbf5e6;
+  border: 2px solid #5c3d2e !important;
+  color: #2c1b10;
+  box-shadow: 2px 2px 0 rgba(59, 35, 20, 0.2) !important;
+}
+
+.app-container.parchment-light .tag-capsule.active {
+  border-color: #3b2314 !important;
+  box-shadow: inset 1px 1px 0 rgba(255, 255, 255, 0.45), 2px 2px 0 #3b2314 !important;
+}
+
+/* 主视窗工具栏 */
+.app-container.parchment-light .toolbar {
+  background: #e9d9b6 !important;
+  border-bottom: 2px solid #5c3d2e !important;
+}
+
+.app-container.parchment-light .btn-tool,
+.app-container.parchment-light .btn-fit-toggle,
+.app-container.parchment-light .sort-select {
+  background: #f5ebd4 !important;
+  border: 2px solid #5c3d2e !important;
+  color: #2c1b10 !important;
+  box-shadow: inset 1px 1px 0 #fff9ec, inset -1px -1px 0 #cbb285 !important;
+}
+
+.app-container.parchment-light .btn-fit-toggle.active,
+.app-container.parchment-light .btn-tool.active {
+  background: #c88a2b !important;
+  color: #fff8e7 !important;
+  border-color: #3b2314 !important;
+}
+
+/* 批量操作栏与临时手牌抽屉 */
+.app-container.parchment-light .batch-bar,
+.app-container.parchment-light .stash-drawer {
+  background: #e6d4ad !important;
+  border-bottom: 2px solid #3b2314 !important;
+  box-shadow: inset 0 2px 0 #f7edd4 !important;
+}
+
+/* 地图卡片：暖棕木框像素相框 */
+.app-container.parchment-light .map-card {
+  background: #fbf4e2 !important;
+  border: 2px solid #3b2314 !important;
+  box-shadow:
+    inset 0 0 0 2px #d8c296,
+    3px 3px 0 rgba(59, 35, 20, 0.32) !important;
+}
+
+.app-container.parchment-light .map-card:hover {
+  border-color: #9e6218 !important;
+  box-shadow:
+    inset 0 0 0 2px #e5b85c,
+    4px 4px 0 #3b2314 !important;
+  transform: translate(-1px, -1px);
+}
+
+.app-container.parchment-light .map-card.active,
+.app-container.parchment-light .map-card.is-selected {
+  border-color: #a63a2b !important;
+  box-shadow:
+    inset 0 0 0 2px #e0a943,
+    4px 4px 0 #3b2314 !important;
+}
+
+.app-container.parchment-light .card-thumb {
+  background: #dcc9a2 !important;
+  border-bottom: 2px solid #5c3d2e !important;
+}
+
+.app-container.parchment-light .card-title {
+  color: #2c1b10 !important;
+}
+
+.app-container.parchment-light .card-meta {
+  color: #6b4c35 !important;
+}
+
+.app-container.parchment-light .badge-grid {
+  background: #3b2314 !important;
+  color: #f8eed8 !important;
+  border: 1px solid #c88a2b !important;
+}
+
+/* 右侧属性检查器：战术卷轴抽屉 */
+.app-container.parchment-light .inspector-panel {
+  background: #ead9b5 !important;
+  border-left: 3px solid #3b2314 !important;
+  box-shadow: inset 2px 0 0 #f7edd4 !important;
+}
+
+.app-container.parchment-light .inspector-header {
+  background: #dfc99b !important;
+  border-bottom: 2px solid #5c3d2e !important;
+}
+
+.app-container.parchment-light .btn-op {
+  background: #f5ebd4 !important;
+  border: 2px solid #3b2314 !important;
+  color: #2c1b10 !important;
+  box-shadow: inset 1px 1px 0 #fff9ec, inset -1px -1px 0 #cbb285, 2px 2px 0 rgba(59, 35, 20, 0.25) !important;
+}
+
+.app-container.parchment-light .btn-op:hover {
+  background: #fbf4e4 !important;
+}
+
+.app-container.parchment-light .btn-op.btn-danger {
+  background: #a63a2b !important;
+  color: #fff8e7 !important;
+  border-color: #3b2314 !important;
+  box-shadow: inset 1px 1px 0 #d66d5e, inset -1px -1px 0 #6e2217, 2px 2px 0 #3b2314 !important;
+}
+
+/* 弹窗 & Toast：RPG 羊皮纸双边框对话框 */
+.app-container.parchment-light .modal-card,
+.app-container.parchment-light .settings-modal {
+  background: #f4e9cf !important;
+  border: 3px solid #3b2314 !important;
+  box-shadow:
+    inset 0 0 0 2px #b89866,
+    8px 8px 0 rgba(35, 20, 10, 0.48) !important;
+  color: #2c1b10 !important;
+}
+
+.app-container.parchment-light .modal-header {
+  background: #e2cea4 !important;
+  border-bottom: 2px solid #3b2314 !important;
+}
+
+.app-container.parchment-light .toast-banner {
+  background: #3b2314 !important;
+  color: #f8eed8 !important;
+  border: 2px solid #c88a2b !important;
+  box-shadow: 4px 4px 0 rgba(35, 20, 10, 0.45) !important;
+}

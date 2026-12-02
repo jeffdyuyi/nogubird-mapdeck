@@ -1,0 +1,50 @@
+@font-face {
+  font-family: 'FusionPixel';
+  src: url('./assets/fonts/fusion-pixel-12px-zh_hans.woff2') format('woff2');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  user-select: none;
+}
+
+html, body {
+  background-color: #efe3c8;
+  color: #2c1b10;
+  font-family: 'FusionPixel', "Microsoft YaHei", "PingFang SC", monospace;
+  -webkit-font-smoothing: none;
+  font-smooth: never;
+  overflow: hidden;
+  line-height: 1.5;
+}
+
+button, input, select, textarea, kbd {
+  font-family: 'FusionPixel', "Microsoft YaHei", "PingFang SC", monospace;
+  -webkit-font-smoothing: none;
+}
+
+/* 像素风硬边滚动条 */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #e2d1ae;
+  border-left: 2px solid #5c3d2e;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #9c6b43;
+  border: 2px solid #3b2314;
+  box-shadow: inset 1px 1px 0 #c69568;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #b57c4e;
+}
